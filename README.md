@@ -6,4 +6,3 @@ REDMIWATCH6 APP
 ## ☕ 개발자 후원하기
 앱이 유용하셨다면 커피 한 잔으로 개발을 응원해 주세요!
 👉 [Buy Me a Coffee로 커피 한 잔 후원하기](https://buymeacoffee.com)
-
